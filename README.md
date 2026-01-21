@@ -62,10 +62,10 @@ A curated list of **free, high-quality Microsoft Azure learning resources**, cov
 ## Arabic Alternatives
 
 - **وأكتر شوية Azure Cloud من الصفر – منهج AZ-900 شرح** (3 Hours)  
-  [Playlist](https://www.youtube.com/playlist?list=PL77yNtB4-LjloDB5sRKLihSYxu0l1ERCB)
+  [Playlist](https://www.youtube.com/playlist?list=PL77yNtB4-LjloDB5sRKLihSYxu0l1ERCB)  
 
 - **AZ-900 Microsoft Azure Fundamentals شرح بالعربي** (6 Hours)  
-  [Playlist](https://www.youtube.com/playlist?list=PLczK3J2J4clmeh328CC13dJrcALcSFZFb)
+  [Playlist](https://www.youtube.com/playlist?list=PLczK3J2J4clmeh328CC13dJrcALcSFZFb)  
 
 ---
 
